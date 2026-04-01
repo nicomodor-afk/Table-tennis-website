@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ping Pong Pro | Club de Tenis de Mesa</title>
+    <style>
+        /* Estilos Generales */
+        :root {
+            --primario: #e63946; /* Rojo deportivo */
+            --secundario: #1d3557; /* Azul oscuro */
+            --fondo: #f1faee;
+            --blanco: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--fondo);
+            color: var(--secundario);
+        }
+
+        header {
+            background-color: var(--secundario);
+            color: var(--blanco);
+            padding: 1rem 0;
+            text-align: center;
+            border-bottom: 5px solid var(--primario);
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(29, 53, 87, 0.7), rgba(29, 53, 87, 0.7)), 
+                        url('https://images.unsplash.com/photo-1534158914592-062992fbe900?auto=format&fit=crop&q=80&w=1000');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h2 { font-size: 3rem; margin-bottom: 10px; }
+        .btn {
+            background-color: var(--primario);
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        .btn:hover { background-color: #c12a36; }
+
+        /* Contenido */
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card i { font-size: 40px; color: var(--primario); }
+
+        /* Formulario */
+        section#contacto {
+            background: var(--secundario);
+            color: white;
+            padding: 40px 0;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        input, textarea {
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🏓 PING PONG PRO</h1>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#clases">Clases</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <h2>Domina la Mesa</h2>
+        <p>Entrenamientos para todos los niveles, desde principiantes hasta competición.</p>
+        <a href="#contacto" class="btn">¡Reserva tu mesa hoy!</a>
+    </section>
+
+    <div class="container" id="clases">
+        <h2 style="text-align: center;">Nuestros Servicios</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Clases Particulares</h3>
+                <p>Mejora tu técnica de revés y tu servicio con entrenadores federados.</p>
+            </div>
+            <div class="card">
+                <h3>Alquiler de Mesas</h3>
+                <p>Ven a jugar con tus amigos en las mejores mesas profesionales de la ciudad.</p>
+            </div>
+            <div class="card">
+                <h3>Torneos Semanales</h3>
+                <p>Pon a prueba tus habilidades y sube en nuestro ranking local.</p>
+            </div>
+        </div>
+    </div>
+
+    <section id="contacto">
+        <div class="container">
+            <h2 style="text-align: center;">Contáctanos</h2>
+            <form>
+                <input type="text" placeholder="Tu nombre" required>
+                <input type="email" placeholder="Tu correo electrónico" required>
+                <textarea rows="4" placeholder="¿En qué podemos ayudarte?"></textarea>
+                <button type="submit" class="btn">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Ping Pong Pro - Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
